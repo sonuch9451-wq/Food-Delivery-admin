@@ -9,7 +9,7 @@ import { Toaster } from 'react-hot-toast'
 
 const App = () => {
 
-  const url = "https://food-delivery-backend-8rj7.onrender.com";
+  const url = "https://food-delivery-backend-1-kipy.onrender.com";
 
   return (
     <div>
